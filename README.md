@@ -41,6 +41,12 @@ When all four requesters remained active, the arbiter produced the following gra
 
 The simulation is completed successfully, and all test cases passed.
 
+### Simulation Result
+![Round-Robin Simulation Result](round-robin-simulation-result.png)
+
+### EPWave
+![Round-Robin EPWave](round-robin-epwave.png)
+
 ## Files
 The Verilog source files and testbench are included in this repository.
 
